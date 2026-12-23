@@ -10,11 +10,13 @@ How to recreate the "8 BIT SCIENCE" look: a pixel-art body part gets hurt, the c
 | V2 | [How Hematoma Work](https://www.youtube.com/shorts/LWS1oNniKyU) | 24.0 s | 1080×1920, 60 fps | Shin hits a step: bruise and cracked bone |
 | V3 | [How eye bruise work](https://www.youtube.com/shorts/Gv6whZD6Sik) | 26.1 s | 720×1280, 30 fps | Mallet to the face: black eye |
 
-**Working sample built from this guide:** `demo_8bit/` ("How a Stab Wound Works", 24.2 s). Finished video: `demo_8bit/render/knife_stab_8bit.mp4`. Copy that folder to start a new video. All code quoted here is taken from it.
+**The one kit to copy:** `cleave_8bit/`. It is the only 8-bit code folder kept in the project. Further characters live inside it, in `cleave_8bit/cast/` (2.7, 2.8).
+
+**First sample built from this guide:** "How a Stab Wound Works", 24.2 s. Finished video: `videos/8bit-anime/stab-wound/video.mp4`. Its code folder, `demo_8bit/`, was removed after delivery, and "the sample" below means that film. Most code quoted here comes from it. For an everyday injury (leg, knife, kitchen), bring the folder back from Git with `git restore --source 94afe0d -- demo_8bit`, and remove it again when the video is done (15.6).
 
 **Approved look (22 December 2026).** The channel owner approved this sample as the exact style to make. Match its pixel detail (4.7), its pouring blood (4.6) and its thumbnail, title and description (17). Where the sample and the references differ, **follow the sample**.
 
-**Two saved characters (23 December 2026).** Videos about anime techniques use the **White-Haired Fighter** (gets hit) and the **Pink-Haired Caster** (attacks). Both are drawn in code and must look the same in every video. Copy `cleave_8bit/` instead of `demo_8bit/` when either one appears, and follow 2.6 and 17.6.
+**Two saved characters (23 December 2026).** Videos about anime techniques use the **White-Haired Fighter** (gets hit) and the **Pink-Haired Caster** (attacks). Both are drawn in code and must look the same in every video. Follow 2.6 and 17.6 when either one appears.
 
 **How to read the numbers**
 - **[M]** measured from the reference files (pixels, colours, tempo, loudness).
@@ -293,14 +295,15 @@ The channel owner's own pixel drawing. They redrew it on 23 December 2026, and *
 
 | | |
 |---|---|
-| Sprite | `adapt_monster_8bit/art/adapting_monster_v2.png`, 91×110 px, transparent background |
-| Untouched original | `adapt_monster_8bit/art/adapting_monster_v2_original.png` |
+| Sprite | `cleave_8bit/cast/adapting_monster/art/adapting_monster_v2.png`, 91×110 px, transparent background |
+| Untouched original | `cleave_8bit/cast/adapting_monster/art/adapting_monster_v2_original.png` |
 | Preview | `refs/characters_8bit/adapting_monster_v2.png` |
 | Size | 2 screen cells per drawn pixel (182×220 cells) in the film, 3 in the thumbnail. At rest this must be a whole number |
-| Working film | `adapt_monster_8bit/` ("How Adapting to Cleave Works"). Copy this folder to a new one for the next video with him |
+| Code | `cleave_8bit/cast/adapting_monster/`, the full kit of "How Adapting to Cleave Works". Copy this folder to a new one for the next video with him |
+| Finished video | `videos/8bit-anime/adapting-to-cleave/` |
 | First drawing | `cleave_8bit/art/adapting_monster.png`, 73×92 px. Kept for reference, no longer used |
 
-**How a still drawing acts in a film** (all in `adapt_monster_8bit/src/exterior.js`):
+**How a still drawing acts in a film** (all in `cleave_8bit/cast/adapting_monster/src/exterior.js`):
 
 - `pose(t)` moves the picture as a paper cut-out. The rows above the belt shift by one cell to breathe, and by up to about five to stagger. The whole picture slides and leans when hit. Feet stay on the ground.
 - `paint(t)` draws on a second, see-through layer in the same pixel size: the cut, running blood, bone plates and the final scratch. It only paints where the drawing has pixels, so the drawing itself is never changed.
@@ -328,8 +331,9 @@ Based on a head-and-shoulders pixel drawing by the channel owner. On 23 December
 | Target code | `src/caster_side.js`: `drawCaster(ctx,{hit,face,breath})`, whole body facing left, 290×480, wound `HOLE` at (206, 252); the film draws him 8 cells further left. `face` is `calm`, `shock` or `pain`; `hit` 0 to 1 brings the hand up to the wound |
 | Shared drawing tools | `src/paint.js`: rounded parts, limbs and hair spikes, each shaded in flat tones with an ink edge |
 | Model sheets | `refs/characters_8bit/blood_shooter_side.png` and `caster_side.png` (current); `blood_shooter_v2.png` and `caster_v2.png` are the front views. Redraw them with `python models.py s` or `c` |
-| Owner's drawing | `piercing_blood_8bit/art/blood_shooter_original.png`, kept untouched. The first version of the film is in `old_models/`, the second (two panels, front-view models) in `old_models/v2_panels/` |
-| Working film | `piercing_blood_8bit/` ("How Piercing Blood Works"). Copy this folder for the next video with him |
+| Owner's drawing | `cleave_8bit/cast/blood_shooter/art/blood_shooter_original.png`, kept untouched |
+| Code | `cleave_8bit/cast/blood_shooter/`, the full kit of "How Piercing Blood Works". Paths in this section are inside it. Copy this folder for the next video with him |
+| Finished video | `videos/8bit-anime/piercing-blood/`. The first two versions (a stacked panel layout and older models) are in its `older/` folder |
 
 - **One shared room, face to face.** Shooter on the left, target on the right, both whole-body on the same floor. The shooter's arms are straight out, palms together, fingertips aimed at the target, and the jet crosses the gap level at chest height (`src/exterior.js`). The owner found the earlier two-panel layout hard to read, so do not split attacker and target into panels.
 - **Keep the gap clear.** At least 60 cells between fingertips and chest, nothing behind the jet, and the paper screens washed pale (`room` in `src/exterior.js`) so figures and blood stand out. The needle is visible in flight for about 0.6 s, with horizontal speed lines; blood leaves through the target's back, away from the shooter.
@@ -1192,6 +1196,8 @@ Change five things: **object, outside view, layer stack, damage shape, stage lis
 
 ### 15.1 Files
 
+The stab-wound kit. `cleave_8bit/` has the same layout, plus `src/head.js`, `src/caster.js` and `src/slashes.js` for its characters and `cast/` for the other two.
+
 ```
 demo_8bit/
   index.html        import map → three.module.js
@@ -1275,22 +1281,28 @@ Setup needs Python with numpy, Pillow and Playwright (Chromium), plus ffmpeg. th
 1. Copy the kit:
 
 ```powershell
-Copy-Item -Recurse demo_8bit my_injury_8bit
-```
-
-   If the Fighter or the Caster appears (2.6), copy their kit instead:
-
-```powershell
 Copy-Item -Recurse cleave_8bit my_injury_8bit
 ```
 
-   Clear the copied output, or a shorter film will end on leftover sample frames:
+   Remove the other characters from the copy, they stay in the original:
+
+```powershell
+Remove-Item -Recurse my_injury_8bit/cast
+```
+
+   For the Adapting Monster or the Blood Shooter, copy only their kit instead:
+
+```powershell
+Copy-Item -Recurse cleave_8bit/cast/blood_shooter my_injury_8bit
+```
+
+   Clear the copied output if there is any, or a shorter film will end on leftover sample frames:
 
 ```powershell
 Remove-Item -Recurse my_injury_8bit/render
 ```
 
-   Keep the copy directly in the project root, beside `demo/`. `index.html` loads three.js from `../demo/node_modules/…`, and `render.py` serves only the folder above itself, so a copy deeper down (for example in `films/`) will not load. Then work from inside the copy:
+   Keep the copy directly in the project root, beside `demo/`. `index.html` loads three.js from `../demo/node_modules/…`, and `render.py` serves only the folder above itself, so a copy deeper down (for example in `films/`) will not load. (The two kits in `cast/` find the project root on their own and run from any depth.) Then work from inside the copy:
 
 ```powershell
 Set-Location my_injury_8bit
@@ -1327,6 +1339,18 @@ python cover.py
 ```
 
 7. Write `render/youtube.txt` (title and description) from the template in section 17.
+
+8. Clean up as in 15.6.
+
+### 15.6 After the video is finished: keep the video, delete the code
+
+A standing rule from the channel owner. The project keeps one code folder per style; for 8-bit that is `cleave_8bit/`.
+
+1. Copy the video, `cover.jpg` and `youtube.txt` to `videos/8bit-anime/<slug>/` (the video is named `video.mp4`). Compare file hashes with the originals.
+2. A new character or prop the owner wants to see again goes into `cleave_8bit/cast/<name>/`, with a section in this guide.
+3. Commit the video's code to Git, so it can be brought back if the owner asks for a change.
+4. Delete the video's folder, including frames, WAV and MP3. Never delete `cleave_8bit/`, `demo/` or `films/dau-ho-quyen/`.
+5. Commit the removal. To get an old folder back: `git restore --source <commit> -- <folder>`. All kits made before 23 December 2026 are in commit `94afe0d`.
 
 ---
 
@@ -1392,7 +1416,7 @@ Make these for **every** video, once the final render is checked. Don't wait to 
 | Thumbnail | `render/cover.jpg`: 2160×3840 (9:16), JPG, under 2 MB |
 | Title and description | `render/youtube.txt`: one title, one description, ready to paste |
 
-Approved example: `demo_8bit/render/cover.jpg` and `demo_8bit/render/youtube.txt`.
+Approved example: `videos/8bit-anime/stab-wound/cover.jpg` and `youtube.txt` beside it.
 
 ### 17.1 Title: always "How a … Works"
 
@@ -1494,7 +1518,7 @@ Check every fact and time against a medical source, and list the sources in the 
 
 ### 17.4 Approved example
 
-`demo_8bit/render/youtube.txt`:
+`videos/8bit-anime/stab-wound/youtube.txt`:
 
 ```text
 TITLE

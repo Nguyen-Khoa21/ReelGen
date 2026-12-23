@@ -1,4 +1,4 @@
-// "Short Stories" channel art: profile picture and banner, built from the Ink Stickmen cast and sets of films/senate-wait (imported, never changed).
+// "Short Stories" channel art: profile picture and banner, built from the Ink Stickmen cast and sets of the film "Why He Made the Senate Wait" (world.js and puppets.js here are its own copies, never changed).
 import * as THREE from 'three';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
@@ -6,8 +6,8 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
-import { buildWorld, SEN_X, SEN_Y, SEN_Z } from '/films/senate-wait/src/world.js';
-import { makePuppet, makeHorse, animatePuppet, billboard, setTint, part, canvas2d, toTexture, INK } from '/films/senate-wait/src/puppets.js';
+import { buildWorld, SEN_X, SEN_Y, SEN_Z } from './world.js';
+import { makePuppet, makeHorse, animatePuppet, billboard, setTint, part, canvas2d, toTexture, INK } from './puppets.js';
 
 const RED = '#C9252D', GOLD = '#E0A93A', NAVY = '#26407E', PAGE = '#FBF3DC';
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });

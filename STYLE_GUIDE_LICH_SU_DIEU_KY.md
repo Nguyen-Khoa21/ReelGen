@@ -2,7 +2,7 @@
 
 Guide riêng cho kênh YouTube Shorts **Lịch Sử Diệu Kỳ**: chuyện sử ít người biết của Việt Nam và thế giới, kể bằng người que vẽ mực trong thế giới 3D tô màu.
 
-- **Phim chuẩn:** [films/dau-ho-quyen](films/dau-ho-quyen/render/out.mp4). Phim thứ hai: [films/san-chuot-ha-noi](films/san-chuot-ha-noi/render/out.mp4). Phân vân điều gì thì mở phim chuẩn ra so.
+- **Phim chuẩn:** [films/dau-ho-quyen](films/dau-ho-quyen/render/out.mp4). Đây là phim duy nhất còn giữ code. Các phim khác chỉ còn video, ở [videos/lich-su-dieu-ky](videos/lich-su-dieu-ky/). Phân vân điều gì thì mở phim chuẩn ra so.
 - **Luật chung của style** (nét vẽ, ánh sáng, máy quay, xuất file) nằm ở [STYLE_PLAYBOOK.md](STYLE_PLAYBOOK.md). File này chỉ ghi phần riêng của kênh. Hai file khác nhau chỗ nào thì theo file này.
 
 ---
@@ -84,7 +84,7 @@ Thứ tự nhịp 3–7 đổi được theo chuyện. Nhịp 1, 8, 10 thì khô
 
 - Người que mực đen, đầu tròn trắng, mặt biểu cảm mạnh. Nhận ra vai nhờ **mũ và áo**, nên mỗi vai chính một bộ khác hẳn nhau.
 - Đồ Việt có sẵn (`puppets.js`): `king`, `mandBlue/Green/Red` (quan), `soldier`, `aothe` (áo the), `tuthan` (áo tứ thân), `babrown/bablue/bagrey` (áo bà ba). Mũ: `crown`, `chuon`, `nondau`, `nonla`, `khanxep`, `khanvan`, `khandau`.
-- Đồ Tây có sẵn: `linen`, `khaki`, `clerk`, `lady`, `sailor`… cùng mũ `pith`, `tophat`, `bowler`. Chưa có đồ trung cổ châu Âu.
+- Đồ Tây có sẵn: `linen`, `khaki`, `clerk`, `lady`, `sailor`… cùng mũ `pith`, `tophat`, `bowler`. Đồ trung cổ châu Âu và đồ thời Trần – Hồ đã vẽ rồi, lấy lại từ Git theo mục 14.
 - Trang phục phải đúng thời và đúng nước. Vua Nguyễn không mặc như vua Trần, vua Đức không đội mũ chuồn.
 - Người có quyền: vênh mặt, đứng cao, máy quay thấp. Người dân: đông, nhỏ, phản ứng thật.
 
@@ -139,6 +139,7 @@ Thứ tự nhịp 3–7 đổi được theo chuyện. Nhịp 1, 8, 10 thì khô
 - Có nhạc thì nhạc tắt ngay trước 4 tiếng cuối, để câu chốt rơi vào khoảng lặng. Không có nhạc thì tiếng nền của từng bối cảnh phải lấp khoảng trống.
 - **Phim nào cũng có SFX**, bám theo từ trong `sfx_cues.py`. Biển chữ đập xuống sau từ khoá 0,07 giây.
 - Mỗi bối cảnh có một tiếng nền: sông, đám đông, gió, chim, ve, cống, phố.
+- **Không dùng tiếng người giả hay gió hú:** `cheer`, `laugh`, `gasp`, `grumble`, `bed_crowd`, `bed_street`, `bed_wind`, `tension`. Dùng `claps`, `giggle`, `bicker`, `bed_bustle`, `bed_market`, `bed_air`, `roll`. `sfx_cues.py` của phim chuẩn làm trước luật này nên còn tiếng cũ, copy sang thì phải thay. Soát bằng `python howl_check.py <phim>` trong `films/`.
 - Mỗi cú lật có một tiếng riêng. Mỗi con vật có tiếng của nó.
 
 ## 9. Thumbnail
@@ -169,14 +170,14 @@ Thứ tự nhịp 3–7 đổi được theo chuyện. Nhịp 1, 8, 10 thì khô
 ## 12. Dựng phim mới
 
 1. Copy code của `films/dau-ho-quyen/` sang `films/<slug>/`. Trong `render/` chỉ copy thư mục `fonts/`. Không sửa phim đã giao.
-2. `film_config.py`: đổi `SCRIPT_FILE`, `SHOW`, `GLUE`, `PORT` (mỗi phim một cổng, đã dùng 8771 và 8772).
+2. `film_config.py`: đổi `SCRIPT_FILE`, `SHOW`, `GLUE`, `PORT` (phim chuẩn dùng 8772, phim mới lấy cổng khác).
 3. Viết lại `src/cast.js`, `sets.js`, `shots.js`, `cuts.js`, `cover.js` và `sfx_cues.py`. Thêm vào `dress.js`, `animals.js`, `puppets.js` khi cần. Giữ nguyên `engine.js`, `kit.js`, `world.js`, `timeline.js`, `main.js`.
 4. Chưa có giọng thì chạy `python ../provisional.py` để có nhịp tạm mà dựng hình.
 5. Mở server cho thư mục phim ở đúng `PORT`, rồi chạy lần lượt:
    `build_vo.py` → `render.py` → `../sfx_mix.py` → `mix_music.py` → `export.sh` → `cover.py`
    Chưa có `render/vo/music/music.mp3` thì bỏ `mix_music.py` và copy `render/vo/mix_sfx.wav` thành `render/vo/mix.wav`.
 6. Đổi giọng thì chạy lại từ `build_vo.py`. Cảnh, phụ đề và SFX tự bám theo giọng mới.
-7. Giao xong thì hỏi trước khi xoá `render/frames/`. Không xoá `render/vo/`.
+7. Phim xong thì dọn theo mục 14.
 
 ## 13. Soát trước khi giao
 
@@ -189,3 +190,20 @@ Thứ tự nhịp 3–7 đổi được theo chuyện. Nhịp 1, 8, 10 thì khô
 - [ ] Từ chốt có nghe rõ, không bị nhạc hay SFX đè không?
 - [ ] Mọi con số đều có nguồn trong file `.md`?
 - [ ] Đủ video, thumbnail, tiêu đề, mô tả?
+
+## 14. Phim xong thì giữ video, xoá code
+
+Luật của chủ kênh. Mỗi dạng phim chỉ giữ một thư mục code, dạng này là `films/dau-ho-quyen/`.
+
+1. Copy `out.mp4` (đổi tên thành `video.mp4`), `cover.jpg`, `youtube.txt` sang `videos/lich-su-dieu-ky/<slug>/`. So hash với bản gốc.
+2. Commit code của phim vào Git để còn lấy lại khi cần sửa. File giọng và nhạc không nằm trong Git, xoá rồi thì phải tạo lại.
+3. Xoá `films/<slug>/`, gồm cả frame, WAV, MP3. Không xoá `films/dau-ho-quyen/`, `demo/`, `cleave_8bit/` và các file chung `films/*.py`.
+4. Commit lần xoá đó.
+
+**Lấy lại code phim cũ để xem:** `git restore --source 94afe0d -- films/<slug>`, xem xong thì xoá đi.
+
+| Phim | Có gì đáng lấy |
+|---|---|
+| `films/tham-hoa-erfurt-1184` | Đồ và mũ Đức trung cổ, áo giáp, cờ huy hiệu, nhà khung gỗ, râu quai nón |
+| `films/tien-giay-ho-quy-ly` | Áo giao lĩnh, quan phục và mũ thời Trần – Hồ |
+| `films/san-chuot-ha-noi` | Hà Nội thời Pháp, chuột, cống |

@@ -22,3 +22,6 @@ __pycache__/
 /refs/*.jpg
 /refs/8bit/
 /scripts/refs_cleave/
+
+# Thumbnails of finished videos stay beside the videos on the local disk
+/videos/**/*.jpg

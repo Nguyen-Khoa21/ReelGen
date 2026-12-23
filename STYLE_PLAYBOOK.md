@@ -57,7 +57,7 @@ Don't skip §14 or §17.
 | [render.py](demo/render.py) | frame capture |
 | [sheet.py](demo/sheet.py) | contact sheets |
 
-For a new film, **copy `demo/` to a new folder** (e.g. `films/<slug>/`) and edit there. Keep `demo/` as the frozen reference.
+For a new film, **copy `demo/` to a new folder** (e.g. `films/<slug>/`) and edit there. Keep `demo/` as the frozen reference. It is the only English film code kept in the project: once a film is finished, its video goes to `videos/` and its code is deleted (§18).
 
 ---
 
@@ -621,6 +621,7 @@ Use the installed **watch** skill (local engine: `--engine local --detail balanc
 11. **Review** (§14). Fix, re-render the affected frames, re-export.
 12. **Package** (§17): `render/cover.jpg`, then the title and description in `render/youtube.txt`.
 13. **Hand over:** links to `out.mp4`, `cover.jpg` and `youtube.txt`, the title and description as text, and the §14 report.
+14. **Clean up** (§18).
 
 Typical credits: 2 VO takes (≈ 120 each per 35 words), Scribe 0, music ≈ 90, so **≈ 330 credits for a 10 s film**. VO cost scales with script length.
 
@@ -653,7 +654,7 @@ Make these for **every** film, after the review (§14) passes. Don't wait to be 
 | Cover image | `render/cover.jpg`: 2160 × 3840 (9:16), JPG, under 2 MB |
 | Title and description | `render/youtube.txt`: one title, one description, ready to paste |
 
-Reference set: "Why He Made the Senate Wait" ([cover.jpg](films/senate-wait/render/cover.jpg), [youtube.txt](films/senate-wait/render/youtube.txt)).
+Reference set: "Why He Made the Senate Wait" ([cover.jpg](videos/short-stories/senate-wait/cover.jpg), [youtube.txt](videos/short-stories/senate-wait/youtube.txt)).
 
 ### 17.1 Cover: the idea
 Stage a **new still** with the film's own sets and cast. Don't grab a film frame: those are framed for captions, not for big lettering.
@@ -809,3 +810,25 @@ How true is it? The Dust Bowl, Bennett and the law are all real. The stalling st
 - **The user uploads.** Claude never signs in to, posts to or changes the YouTube channel unless asked to.
 - To add the cover (as of December 2026): on a computer, YouTube Studio → Content → Shorts → open the Short → Thumbnail → Upload file → Save. The account must be verified. Custom covers for Shorts are new and the size limit is reported differently (2 MB or 50 MB), so stay under 2 MB and check [YouTube Help](https://support.google.com/youtube/answer/72431?hl=en) if the option is missing.
 - People swiping the Shorts feed reportedly don't see the cover; it shows on the channel page and in search. **Frame 0 still has to work as a poster (§2.8).**
+
+---
+
+## 18. After the film is finished: keep the video, delete the code
+
+A standing rule from the creator. The project keeps one code folder per style: `demo/` (English), `films/dau-ho-quyen/` (Vietnamese), `cleave_8bit/` (8-bit).
+
+1. Copy `out.mp4` (as `video.mp4`), `cover.jpg` and `youtube.txt` to `videos/short-stories/<slug>/`, or `videos/lich-su-dieu-ky/<slug>/` for the Vietnamese channel. Compare file hashes with the originals.
+2. Commit the film's code to Git, so it can be brought back if the creator asks for a change. The voice and music files are not in Git: once they are deleted, a new voice-over has to be generated and paid for again.
+3. Delete `films/<slug>/`, including frames, WAV and MP3. Never delete the three folders above or the shared tools `films/*.py`.
+4. Commit the removal, and point any hand-over links at `videos/`.
+
+**Older films for reference.** All film code up to 23 December 2026 is in commit `94afe0d`. Bring a folder back with `git restore --source 94afe0d -- films/<slug>`, look at it, then delete it again:
+
+| Film | Worth looking at for |
+|---|---|
+| `films/senate-wait` | 1930s Washington, dust storm; grew directly out of `demo/`. `channel/src/` holds its `world.js` and `puppets.js` |
+| `films/great-stink` | Victorian London, river, diagrams |
+| `films/ice-king` | Ships, ice, tropical port; set kit in `src/setkit.js` |
+| `films/pigeon-bomb` | 1940s laboratory, pigeons (`src/pigeon.js`) |
+
+The last three use the split-up engine (`engine.js`, `kit.js`, `sets.js`, `shots.js`), which is also in `films/dau-ho-quyen/src/`.

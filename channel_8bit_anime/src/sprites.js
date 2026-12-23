@@ -1,8 +1,8 @@
 // Exports the approved Black Flash sprites (imported, never changed) as native-size PNGs for art.py.
 import * as THREE from 'three';
-import {makeAnatomy} from '/blackflash_8bit/src/anatomy.js';import {makeExterior} from '/blackflash_8bit/src/exterior.js';import {hall,lantern} from '/blackflash_8bit/src/props.js';import {headArt} from '/blackflash_8bit/src/head.js';
+import {makeAnatomy} from './blackflash/anatomy.js';import {makeExterior} from './blackflash/exterior.js';import {hall,lantern} from './blackflash/props.js';import {headArt} from './blackflash/head.js';
 THREE.ColorManagement.enabled=false;
-const TL=await(await fetch('/blackflash_8bit/timeline.json')).json();
+const TL=await(await fetch('./blackflash/timeline.json')).json();
 const R=new THREE.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,alpha:true,premultipliedAlpha:false});R.outputColorSpace=THREE.LinearSRGBColorSpace;R.setPixelRatio(1);R.setClearColor(0,0);
 const cv=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');f(g);return c;};
 const ext=makeExterior(TL),ana=makeAnatomy(TL.beats);
