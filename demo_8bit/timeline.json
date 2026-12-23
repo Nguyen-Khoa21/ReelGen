@@ -1,0 +1,44 @@
+{
+  "title": "How a Stab Wound Works",
+  "cover": {"ext": 0.80, "ana": 5.5, "shift": [28, 62], "split": 268, "from": 172,
+    "text": [["INSIDE A", 3, 66, "#ffffff"], ["STAB WOUND", 4, 92, "#f0c850"]]},
+  "fps": 30, "bpm": 144, "duration": 24.1667, "frames": 725,
+  "beats": {
+    "impact": 0.30, "pull": 0.72, "bloom": 0.85, "reticle": 2.033, "crash": 2.453, "wipeIn": 2.833, "worst": 2.933, "rewind": 3.333,
+    "slow": 3.733, "touch": 4.183, "pierce": 4.383, "vesselCut": 5.133, "lift": 5.583, "bleed": 5.833, "platelets": 7.733, "fibrin": 8.733,
+    "scab": 9.933, "neutro": 10.733, "macro": 12.133, "sprout": 14.233, "fibro": 15.433, "epi": 17.333, "shed": 18.833, "scar": 19.533,
+    "wipeOut": 21.033, "pullback": 21.283, "settle": 22.033, "loop": 23.433
+  },
+  "hud": [
+    [3.333, 3.693, "<<", "REWIND"], [3.733, 5.833, ">", "SLOW"], [5.833, 9.533, ">>", "MINUTES"], [9.533, 10.733, ">>", "HOURS"],
+    [10.733, 11.533, ">>", "DAY 1"], [11.533, 12.333, ">>", "DAY 2"], [12.333, 14.233, ">>", "DAY 4"], [14.233, 15.433, ">>", "DAY 6"],
+    [15.433, 17.333, ">>", "WEEK 1"], [17.333, 18.833, ">>", "WEEK 2"], [18.833, 21.033, ">>", "WEEK 3"], [21.433, 22.033, ">>", "WEEK 4"],
+    [22.033, 23.333, ">>", "MONTH 6"]
+  ],
+  "labels": [
+    [3.833, 4.633, "KNIFE TIP", "", 30, 96, "blade"],
+    [4.683, 5.583, "SKIN SPLITS", "ALL LAYERS", 158, 104, "skin"],
+    [5.133, 5.833, "CUT VESSEL", "", 22, 128, "cut"],
+    [6.133, 7.333, "RED BLOOD CELLS", "POUR OUT", 22, 76, "blood"],
+    [7.733, 8.733, "PLATELETS", "PLUG THE HOLE", 164, 104, "platelet"],
+    [8.783, 9.783, "FIBRIN", "TIES THE CLOT", 22, 104, "fibrin"],
+    [9.933, 10.733, "SCAB", "", 178, 112, "scab"],
+    [10.783, 12.033, "NEUTROPHILS", "KILL GERMS", 22, 96, "neutro"],
+    [12.283, 13.933, "MACROPHAGES", "EAT THE MESS", 150, 100, "macro"],
+    [14.283, 15.383, "NEW VESSELS", "FEED THE REPAIR", 22, 108, "sprout"],
+    [15.533, 17.133, "FIBROBLASTS", "WEAVE COLLAGEN", 140, 100, "fibro"],
+    [17.433, 18.633, "NEW SKIN", "CLOSES THE GAP", 22, 104, "epi"],
+    [19.583, 20.883, "SCAR", "STRONG NOT PERFECT", 128, 108, "scar"],
+    [22.183, 23.283, "THIN SCAR", "", 30, 150, "ext"]
+  ],
+  "sfx": [
+    [0.0, "fall", 0.3], [0.3, "hit", 0.45], [0.72, "schwing", 0.25], [0.833, "spurt", 0.22], [0.9, "bloom", 0.35], [1.0, "pour", 1.45], [1.25, "spurt", 0.18],
+    [1.367, "splat", 0.2], [1.667, "spurt", 0.18], [1.967, "splat", 0.3], [2.033, "lock", 0.25], [2.083, "spurt", 0.18],
+    [2.383, "crash", 0.5], [2.853, "wipe", 0.28], [3.333, "rewind", 0.4], [3.753, "descend", 0.45], [4.213, "thud", 0.2],
+    [4.383, "slice", 0.35], [4.783, "slice", 0.35], [5.133, "snap", 0.35], [5.583, "schwing", 0.28], [5.833, "spurt", 0.22], [5.883, "pour", 1.9],
+    [6.25, "spurt", 0.18], [6.667, "spurt", 0.18], [7.083, "spurt", 0.18], [7.5, "drip", 0.4],
+    [7.733, "ticks", 0.8], [8.753, "zips", 0.85], [9.933, "settle", 0.5], [10.783, "blips", 1.1], [12.283, "gulps", 1.8],
+    [14.283, "grow", 0.9], [15.533, "weave", 1.6], [17.383, "rise", 1.1], [18.833, "crunch", 0.4], [19.583, "chime", 0.6],
+    [21.013, "wipe", 0.28], [21.283, "pull", 0.7], [22.083, "chime", 0.6], [23.453, "fall", 0.7]
+  ]
+}

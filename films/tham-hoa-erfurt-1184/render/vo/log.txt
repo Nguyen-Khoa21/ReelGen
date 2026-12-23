@@ -1,0 +1,95 @@
+raw 89.04s, speech 0.12-88.76, 64 pauses cut; 299 words, 94 cards; video 62.47s = 1874 frames; 4.79 syl/s
+  0.00 1.43  Năm 1184,
+  1.43 0.56  hàng chục người
+  1.99 0.55  chết ngạt dưới
+  2.54 0.77  một hố xí.
+  3.31 0.62  Trong đó có
+  3.94 0.68  cả bá tước.
+  4.62 0.80  Mà lúc ấy…
+  5.42 0.46  họ đang họp
+  5.88 0.67  ở tầng trên.
+  6.55 0.33  Chuyện xảy
+  6.88 0.86  ra ở Erfurt,
+  7.75 0.79  nước Đức ngày nay.
+  8.53 0.61  Hai ông lớn trong
+  9.14 0.52  vùng đang tranh
+  9.66 0.62  nhau đất đai:
+ 10.28 0.70  một tổng giám mục,
+ 10.97 0.81  và một lãnh chúa.
+ 11.79 0.88  Cãi mãi không xong.
+ 12.67 0.60  Vua Henry,
+ 13.26 0.84  mới 18 tuổi,
+ 14.10 0.48  đang trên đường
+ 14.59 0.66  đi đánh Ba Lan,
+ 15.25 0.50  bèn ghé vào
+ 15.74 0.46  phân xử.
+ 16.21 0.74  "Gọi hết lên đây!
+ 16.95 0.92  Hôm nay phải xong!"
+ 17.87 0.71  Thế là bá tước,
+ 18.58 0.44  quý tộc,
+ 19.02 0.88  tùy tùng kéo đến,
+ 19.89 0.73  chật kín căn phòng
+ 20.63 0.48  trên lầu.
+ 21.11 0.51  Người mỗi
+ 21.62 0.62  lúc một đông.
+ 22.24 0.52  Còn xà gỗ
+ 22.77 0.58  dưới chân họ,
+ 23.34 0.57  thì đã mục.
+ 23.91 0.34  Rắc.
+ 24.25 0.96  Cả sàn nhà đổ sập!
+ 25.20 0.55  Họ rơi xuyên
+ 25.75 0.68  qua tầng dưới.
+ 26.43 0.66  Nhưng dưới cùng,
+ 27.09 0.39  không phải
+ 27.48 0.52  là nền đất.
+ 27.99 0.71  Mà là hố phân
+ 28.70 0.62  của tòa nhà.
+ 29.32 0.64  Sử cũ chép,
+ 29.95 0.32  có người
+ 30.27 0.59  được kéo lên,
+ 30.86 0.68  rất vất vả.
+ 31.54 0.31  Những người
+ 31.84 0.37  còn lại,
+ 32.22 0.93  chết ngạt trong đó.
+ 33.15 0.69  Đời sau ước
+ 33.84 0.86  chừng 60 người.
+ 34.70 0.70  Còn nhà vua?
+ 35.40 0.74  Chuyện kể rằng,
+ 36.14 0.64  ông đang ngồi trong
+ 36.78 1.01  hốc cửa sổ bằng đá.
+ 37.79 0.62  Sàn thì sập,
+ 38.41 0.82  mà tường thì không.
+ 39.24 0.63  Phải bắc thang,
+ 39.87 0.72  ông mới xuống được.
+ 40.58 0.80  Sao dưới phòng họp,
+ 41.38 0.41  lại có cái
+ 41.79 0.66  hố như thế?
+ 42.45 0.70  Vì thời ấy,
+ 43.15 0.67  nhà xí nằm
+ 43.82 0.69  ngay trên lầu.
+ 44.50 0.96  Mọi thứ cứ thế rơi
+ 45.46 0.73  thẳng xuống hố.
+ 46.20 0.87  Hố thì đầy dần.
+ 47.07 0.99  Gỗ thì mục dần.
+ 48.06 0.75  Còn người ở trên,
+ 48.82 0.49  thì chẳng ai
+ 49.30 0.58  nhìn xuống.
+ 49.88 0.43  Thoát nạn,
+ 50.31 1.22  nhà vua bỏ đi ngay.
+ 51.53 0.68  Còn hai ông
+ 52.21 0.72  lớn cãi nhau?
+ 52.92 0.91  Cả hai đều sống.
+ 53.83 0.56  Vị lãnh chúa
+ 54.39 0.52  rơi xuống cùng
+ 54.91 0.45  mọi người,
+ 55.35 0.79  vậy mà vẫn thoát.
+ 56.15 0.60  Rồi họ…
+ 56.74 0.52  cãi tiếp.
+ 57.27 0.69  Cuộc họp ấy,
+ 57.96 0.63  vốn để dẹp
+ 58.59 0.67  một mối thù.
+ 59.26 0.61  Sàn sập.
+ 59.87 0.57  Phòng sập.
+ 60.44 0.54  Thứ duy nhất
+ 60.98 0.48  không sập…
+ 61.47 1.00  là mối thù.

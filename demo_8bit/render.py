@@ -1,0 +1,33 @@
+"""python render.py [seconds ...]  -> stills + contact sheet;  no args -> every frame to render/frames.
+Starts and stops its own static server (serves the ReelGen root so ../demo/node_modules resolves)."""
+import base64, functools, http.server, json, os, sys, threading, time
+from playwright.sync_api import sync_playwright
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+TL = json.load(open(os.path.join(HERE, 'timeline.json')))
+class Q(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+Q.extensions_map = {**Q.extensions_map, '.js': 'text/javascript'}
+srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Q, directory=ROOT))
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+secs = [float(a) for a in sys.argv[1:]]; stills = bool(secs)
+frames = [min(TL['frames'] - 1, round(s * TL['fps'])) for s in secs] or list(range(TL['frames']))
+out = os.path.join(HERE, 'render', 'stills' if stills else 'frames'); os.makedirs(out, exist_ok=True)
+with sync_playwright() as p:
+    b = p.chromium.launch(args=['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'])
+    pg = b.new_page(viewport={'width': 300, 'height': 520}); logs = []
+    pg.on('console', lambda m: logs.append(f'{m.type}: {m.text[:600]}')); pg.on('pageerror', lambda e: logs.append(f'PAGEERROR error: {e}'))
+    pg.goto(f'http://127.0.0.1:{srv.server_address[1]}/{os.path.basename(HERE)}/index.html')
+    try: pg.wait_for_function('window.ready === true', timeout=60000)
+    except Exception: print('\n'.join(logs)); raise
+    t0 = time.time()
+    for i, n in enumerate(frames):
+        d = pg.evaluate(f'window.renderFrame({n})')
+        open(os.path.join(out, f's_{i:02d}.jpg' if stills else f'{n:05d}.jpg'), 'wb').write(base64.b64decode(d.split(',', 1)[1]))
+    bad = [l for l in logs if 'error' in l.lower()]
+    print('\n'.join(bad[:8]) or 'no console errors'); print(f'{len(frames)} frames in {time.time()-t0:.1f}s'); b.close()
+srv.shutdown()
+if stills:
+    from PIL import Image
+    c = min(8, len(frames)); r = -(-len(frames) // c); s = Image.new('RGB', (c * 270, r * 480))
+    for i in range(len(frames)): s.paste(Image.open(os.path.join(out, f's_{i:02d}.jpg')).resize((270, 480), Image.BOX), (i % c * 270, i // c * 480))
+    s.save(os.path.join(HERE, 'render', 'sheet.png'))

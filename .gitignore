@@ -1,0 +1,24 @@
+# Separate project with its own repository
+/yt-dashboard/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+
+# Rendered output and media stay on the local disk (videos exceed GitHub's 100 MB limit)
+*.mp4
+*.wav
+*.mp3
+*.log
+**/render/**/*.jpg
+**/render/**/*.png
+**/render/**/*.ass
+**/old_models/**/*.jpg
+
+# Licensed Windows fonts: copy them from C:\Windows\Fonts instead
+*.ttf
+
+# Frames taken from other people's videos: local reference only
+/refs/*.jpg
+/refs/8bit/
+/scripts/refs_cleave/

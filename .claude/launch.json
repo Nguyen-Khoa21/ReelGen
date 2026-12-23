@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "yt-dashboard", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "yt-dashboard", "run", "dev"], "port": 3210 }
+  ]
+}

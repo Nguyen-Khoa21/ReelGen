@@ -1,0 +1,15 @@
+import { scene } from './engine.js';
+import { makePuppet } from './puppets.js';
+import { makeElephant, makeTiger } from './animals.js';
+export const vua = makePuppet({ kind: 'king', hat: 'crown', mustache: true, seed: 3, scale: 1.05 });
+export const linh1 = makePuppet({ kind: 'soldier', hat: 'nondau', seed: 4 }), linh2 = makePuppet({ kind: 'soldier', hat: 'nondau', mustache: true, seed: 6 }), linh3 = makePuppet({ kind: 'soldier', hat: 'nondau', seed: 9 });
+export const xanh = makePuppet({ kind: 'mandBlue', hat: 'chuon', seed: 7 }), luc = makePuppet({ kind: 'mandGreen', hat: 'chuon', mustache: true, seed: 8 });
+export const nau = makePuppet({ kind: 'babrown', hat: 'nonla', seed: 11 }), ba = makePuppet({ kind: 'tuthan', hat: 'khanvan', seed: 12 }), trai = makePuppet({ kind: 'bablue', hat: 'khandau', seed: 13 });
+export const khach1 = makePuppet({ kind: 'tourist', seed: 21 }), khach2 = makePuppet({ kind: 'bagrey', hat: 'nonla', seed: 22 });
+export const cast = [vua, linh1, linh2, linh3, xanh, luc, nau, ba, trai, khach1, khach2];
+cast.forEach((P) => scene.add(P.root));
+export const props = [];
+export const mine = (P, kind, side, w, h) => { const m = P.holdProp(kind, side, { w, h }); m.visible = false; props.push(m); return m; };
+export const voi = makeElephant({ tusks: true, dress: true }), voicai = makeElephant({ tusks: false, dress: true, col: '#A0909A' });
+export const ho = makeTiger({}), hoyeu = makeTiger({ weak: true });
+[voi, voicai, ho, hoyeu].forEach((a) => { scene.add(a.root); props.push(a.root); });
