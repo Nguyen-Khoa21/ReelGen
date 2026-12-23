@@ -1,4 +1,4 @@
-"""Render the channel art: python render.py [avatar] [banner]. Serves the ReelGen folder itself on a free local port."""
+"""Render the channel art: python render.py [avatar] [banner]. Serves the lich-su-dieu-ky folder itself on a free local port."""
 import base64, functools, http.server, io, os, sys, threading
 from PIL import Image
 from playwright.sync_api import sync_playwright
@@ -12,7 +12,7 @@ with sync_playwright() as p:
     pg = b.new_page(); logs = []
     pg.on('console', lambda m: logs.append(f'{m.type}: {m.text}')); pg.on('pageerror', lambda e: logs.append(f'PAGEERROR: {e}'))
     pg.add_init_script("addEventListener('error', () => { window.failed = true; })")
-    pg.goto(f'http://127.0.0.1:{srv.server_port}/channel_lich_su_dieu_ky/index.html')
+    pg.goto(f'http://127.0.0.1:{srv.server_port}/channel/index.html')
     try: pg.wait_for_function('window.ready === true || window.failed', timeout=40000)
     except Exception: print('\n'.join(logs)); raise
     if pg.evaluate('window.failed'): sys.exit('\n'.join(logs))

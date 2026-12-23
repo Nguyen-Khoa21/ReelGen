@@ -1,4 +1,4 @@
-"""Render the channel art: python render.py [avatar] [banner] [senateCover]. Serves the ReelGen folder itself on a free local port."""
+"""Render the channel art: python render.py [avatar] [banner] [senateCover]. Serves the short-stories folder itself on a free local port."""
 import base64, functools, http.server, io, os, sys, threading
 from PIL import Image
 from playwright.sync_api import sync_playwright
@@ -19,6 +19,6 @@ with sync_playwright() as p:
     for name in sys.argv[1:] or ['avatar', 'banner']:
         im = Image.open(io.BytesIO(base64.b64decode(pg.evaluate(f'window.art.{name}()').split(',', 1)[1]))).convert('RGB')
         if name == 'avatar': im.resize((800, 800), Image.LANCZOS).save(os.path.join(HERE, 'profile-picture.png'), optimize=True)
-        elif name == 'senateCover': im.save(os.path.join(ROOT, 'videos', 'short-stories', 'senate-wait', 'cover.jpg'), quality=88)
+        elif name == 'senateCover': im.save(os.path.join(ROOT, 'videos', 'senate-wait', 'cover.jpg'), quality=88)
         else: im.save(os.path.join(HERE, 'banner.jpg'), quality=94, subsampling=0)
     print('\n'.join(l for l in logs if 'error' in l.lower()) or 'ok'); b.close()

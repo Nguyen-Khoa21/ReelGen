@@ -2,7 +2,7 @@
 import http.server,functools,threading,os,sys
 from playwright.sync_api import sync_playwright
 H=ROOT=os.path.dirname(os.path.abspath(__file__))
-while not os.path.isdir(os.path.join(ROOT,'demo','node_modules')):ROOT=os.path.dirname(ROOT)
+while not os.path.isdir(os.path.join(ROOT,'node_modules','three')):ROOT=os.path.dirname(ROOT)
 os.makedirs(os.path.join(H,'render'),exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*a):pass

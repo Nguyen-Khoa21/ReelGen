@@ -2,9 +2,9 @@
 import base64, functools, http.server, io, os, sys, threading
 from PIL import Image
 from playwright.sync_api import sync_playwright
-def iter_up(p):                                                      # ReelGen root = nearest folder above that holds demo/node_modules, so this kit runs at any depth
+def iter_up(p):                                                      # 8bit-anime folder = nearest folder above that holds node_modules/three, so this kit runs at any depth
     while p != os.path.dirname(p): p = os.path.dirname(p); yield p
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = next(p for p in iter_up(HERE) if os.path.isdir(os.path.join(p, 'demo', 'node_modules'))); OUT = os.path.join(HERE, 'render'); os.makedirs(OUT, exist_ok=True)
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = next(p for p in iter_up(HERE) if os.path.isdir(os.path.join(p, 'node_modules', 'three'))); OUT = os.path.join(HERE, 'render'); os.makedirs(OUT, exist_ok=True)
 URL = os.path.relpath(HERE, ROOT).replace(os.sep, '/')
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a): pass

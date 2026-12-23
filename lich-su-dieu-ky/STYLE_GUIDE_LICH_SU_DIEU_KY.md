@@ -2,8 +2,9 @@
 
 Guide riêng cho kênh YouTube Shorts **Lịch Sử Diệu Kỳ**: chuyện sử ít người biết của Việt Nam và thế giới, kể bằng người que vẽ mực trong thế giới 3D tô màu.
 
-- **Phim chuẩn:** [films/dau-ho-quyen](films/dau-ho-quyen/render/out.mp4). Đây là phim duy nhất còn giữ code. Các phim khác chỉ còn video, ở [videos/lich-su-dieu-ky](videos/lich-su-dieu-ky/). Phân vân điều gì thì mở phim chuẩn ra so.
-- **Luật chung của style** (nét vẽ, ánh sáng, máy quay, xuất file) nằm ở [STYLE_PLAYBOOK.md](STYLE_PLAYBOOK.md). File này chỉ ghi phần riêng của kênh. Hai file khác nhau chỗ nào thì theo file này.
+- **Thư mục:** mọi thứ của kênh nằm trong `lich-su-dieu-ky/`. Đường dẫn trong file này tính từ đó.
+- **Phim chuẩn:** [films/dau-ho-quyen](films/dau-ho-quyen/render/out.mp4). Đây là phim duy nhất còn giữ code. Các phim khác chỉ còn video, ở [videos](videos/). Phân vân điều gì thì mở phim chuẩn ra so.
+- **Luật chung của style** (nét vẽ, ánh sáng, máy quay, xuất file) nằm ở [STYLE_PLAYBOOK.md](../short-stories/STYLE_PLAYBOOK.md). File này chỉ ghi phần riêng của kênh. Hai file khác nhau chỗ nào thì theo file này.
 
 ---
 
@@ -165,7 +166,7 @@ Thứ tự nhịp 3–7 đổi được theo chuyện. Nhịp 1, 8, 10 thì khô
 
 - Sơn mài đỏ, mặt trời trống đồng vàng, ông vua que đội mũ cầm cuộn "SỬ".
 - Khẩu hiệu: "Chuyện lạ sử Việt & thế giới".
-- File ở [channel_lich_su_dieu_ky](channel_lich_su_dieu_ky/description.txt).
+- File ở [channel](channel/description.txt).
 
 ## 12. Dựng phim mới
 
@@ -195,12 +196,12 @@ Thứ tự nhịp 3–7 đổi được theo chuyện. Nhịp 1, 8, 10 thì khô
 
 Luật của chủ kênh. Mỗi dạng phim chỉ giữ một thư mục code, dạng này là `films/dau-ho-quyen/`.
 
-1. Copy `out.mp4` (đổi tên thành `video.mp4`), `cover.jpg`, `youtube.txt` sang `videos/lich-su-dieu-ky/<slug>/`. So hash với bản gốc.
+1. Copy `out.mp4` (đổi tên thành `video.mp4`), `cover.jpg`, `youtube.txt` sang `videos/<slug>/`. So hash với bản gốc.
 2. Commit code của phim vào Git để còn lấy lại khi cần sửa. File giọng và nhạc không nằm trong Git, xoá rồi thì phải tạo lại.
-3. Xoá `films/<slug>/`, gồm cả frame, WAV, MP3. Không xoá `films/dau-ho-quyen/`, `demo/`, `cleave_8bit/` và các file chung `films/*.py`.
+3. Xoá `films/<slug>/`, gồm cả frame, WAV, MP3. Không xoá `films/dau-ho-quyen/`, các file chung `films/*.py` và thư mục của hai kênh kia.
 4. Commit lần xoá đó.
 
-**Lấy lại code phim cũ để xem:** `git restore --source 94afe0d -- films/<slug>`, xem xong thì xoá đi.
+**Lấy lại code phim cũ để xem:** đứng ở thư mục gốc `ReelGen` chạy `git restore --source 94afe0d -- films/<slug>`. Code hiện ra ở `ReelGen/films/`, xem xong thì xoá đi.
 
 | Phim | Có gì đáng lấy |
 |---|---|

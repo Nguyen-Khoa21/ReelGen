@@ -1,10 +1,10 @@
 """python render.py [seconds ...]  -> stills + contact sheet;  no args -> every frame to render/frames.
-Starts and stops its own static server (serves the ReelGen root so ../demo/node_modules resolves)."""
+Starts and stops its own static server (serves the 8bit-anime folder so /node_modules resolves)."""
 import base64, functools, http.server, json, os, sys, threading, time
 from playwright.sync_api import sync_playwright
-def iter_up(p):                                                      # ReelGen root = nearest folder above that holds demo/node_modules, so this kit runs at any depth
+def iter_up(p):                                                      # 8bit-anime folder = nearest folder above that holds node_modules/three, so this kit runs at any depth
     while p != os.path.dirname(p): p = os.path.dirname(p); yield p
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = next(p for p in iter_up(HERE) if os.path.isdir(os.path.join(p, 'demo', 'node_modules')))
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = next(p for p in iter_up(HERE) if os.path.isdir(os.path.join(p, 'node_modules', 'three')))
 URL = os.path.relpath(HERE, ROOT).replace(os.sep, '/')
 TL = json.load(open(os.path.join(HERE, 'timeline.json')))
 class Q(http.server.SimpleHTTPRequestHandler):

@@ -1,5 +1,5 @@
 """python render.py [seconds ...]  -> stills + contact sheet;  no args -> every frame to render/frames.
-Starts and stops its own static server (serves the ReelGen root so ../demo/node_modules resolves)."""
+Starts and stops its own static server (serves the 8bit-anime folder so /node_modules resolves)."""
 import base64, functools, http.server, json, os, sys, threading, time
 from playwright.sync_api import sync_playwright
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)

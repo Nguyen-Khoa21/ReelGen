@@ -11,7 +11,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(args=['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-unsafe-swiftshader'])
     pg = b.new_page(); logs = []
     pg.on('console', lambda m: logs.append(m.text[:500])); pg.on('pageerror', lambda e: logs.append(f'PAGEERROR {e}'))
-    pg.goto(f'http://127.0.0.1:{srv.server_address[1]}/channel_8bit_anime/src/sprites.html')
+    pg.goto(f'http://127.0.0.1:{srv.server_address[1]}/channel/src/sprites.html')
     try: pg.wait_for_function('window.ready === true', timeout=40000)
     except Exception: print('\n'.join(logs)); raise
     for k in pg.evaluate('Object.keys(window.out)'):

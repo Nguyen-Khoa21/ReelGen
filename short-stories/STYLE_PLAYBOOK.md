@@ -2,6 +2,8 @@
 
 This is the full recipe for the look, sound and pipeline of the reference build **"The White Roof"** ([demo/render/out.mp4](demo/render/out.mp4)). Follow it and a new short comes out in exactly the same style.
 
+Everything for the channel "Short Stories" is in `short-stories/`. All paths in this file start from there.
+
 - [STYLE_GUIDE.md](STYLE_GUIDE.md) is the *why*: style DNA decoded from the reference shorts.
 - This file is the *how*: the concrete numbers, code, voice, mix and checks that produced the finished clip.
 
@@ -654,7 +656,7 @@ Make these for **every** film, after the review (§14) passes. Don't wait to be 
 | Cover image | `render/cover.jpg`: 2160 × 3840 (9:16), JPG, under 2 MB |
 | Title and description | `render/youtube.txt`: one title, one description, ready to paste |
 
-Reference set: "Why He Made the Senate Wait" ([cover.jpg](videos/short-stories/senate-wait/cover.jpg), [youtube.txt](videos/short-stories/senate-wait/youtube.txt)).
+Reference set: "Why He Made the Senate Wait" ([cover.jpg](videos/senate-wait/cover.jpg), [youtube.txt](videos/senate-wait/youtube.txt)).
 
 ### 17.1 Cover: the idea
 Stage a **new still** with the film's own sets and cast. Don't grab a film frame: those are framed for captions, not for big lettering.
@@ -815,14 +817,14 @@ How true is it? The Dust Bowl, Bennett and the law are all real. The stalling st
 
 ## 18. After the film is finished: keep the video, delete the code
 
-A standing rule from the creator. The project keeps one code folder per style: `demo/` (English), `films/dau-ho-quyen/` (Vietnamese), `cleave_8bit/` (8-bit).
+A standing rule from the creator. The project keeps one code folder per style: `demo/` (English), `../lich-su-dieu-ky/films/dau-ho-quyen/` (Vietnamese), `../8bit-anime/cleave_8bit/` (8-bit).
 
-1. Copy `out.mp4` (as `video.mp4`), `cover.jpg` and `youtube.txt` to `videos/short-stories/<slug>/`, or `videos/lich-su-dieu-ky/<slug>/` for the Vietnamese channel. Compare file hashes with the originals.
+1. Copy `out.mp4` (as `video.mp4`), `cover.jpg` and `youtube.txt` to `videos/<slug>/`, or `../lich-su-dieu-ky/videos/<slug>/` for the Vietnamese channel. Compare file hashes with the originals.
 2. Commit the film's code to Git, so it can be brought back if the creator asks for a change. The voice and music files are not in Git: once they are deleted, a new voice-over has to be generated and paid for again.
-3. Delete `films/<slug>/`, including frames, WAV and MP3. Never delete the three folders above or the shared tools `films/*.py`.
+3. Delete `films/<slug>/`, including frames, WAV and MP3. Never delete the three folders above or the shared sound tools `../lich-su-dieu-ky/films/*.py`.
 4. Commit the removal, and point any hand-over links at `videos/`.
 
-**Older films for reference.** All film code up to 23 December 2026 is in commit `94afe0d`. Bring a folder back with `git restore --source 94afe0d -- films/<slug>`, look at it, then delete it again:
+**Older films for reference.** All film code up to 23 December 2026 is in commit `94afe0d`, from before the project was split by channel. From the `ReelGen` root, bring a folder back with `git restore --source 94afe0d -- films/<slug>`, look at it, then delete it again:
 
 | Film | Worth looking at for |
 |---|---|
@@ -831,4 +833,4 @@ A standing rule from the creator. The project keeps one code folder per style: `
 | `films/ice-king` | Ships, ice, tropical port; set kit in `src/setkit.js` |
 | `films/pigeon-bomb` | 1940s laboratory, pigeons (`src/pigeon.js`) |
 
-The last three use the split-up engine (`engine.js`, `kit.js`, `sets.js`, `shots.js`), which is also in `films/dau-ho-quyen/src/`.
+The last three use the split-up engine (`engine.js`, `kit.js`, `sets.js`, `shots.js`), which is also in `../lich-su-dieu-ky/films/dau-ho-quyen/src/`.

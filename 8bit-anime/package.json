@@ -1,0 +1,7 @@
+{
+  "name": "8bit-anime",
+  "private": true,
+  "dependencies": {
+    "three": "0.188.0"
+  }
+}
