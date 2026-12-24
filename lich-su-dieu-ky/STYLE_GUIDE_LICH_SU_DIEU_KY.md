@@ -211,3 +211,5 @@ Luật của chủ kênh. Mỗi dạng phim chỉ giữ một thư mục code, d
 | `films/san-chuot-ha-noi` | Hà Nội thời Pháp, chuột, cống |
 | `films/bay-coc-bach-dang` (commit `a68e83b`) | Thuyền chiến, sông có thuỷ triều, bãi cọc, quán nước, quân Trần và quân Nguyên |
 | `films/gau-binh-nhi-wojtek` (commit `a68e83b`) | Gấu nhiều tư thế, lính Ba Lan thế chiến 2, trại lính, tàu, sở thú, xe tải |
+| `films/con-thuyen-son-xanh` (commit `eff5928`) | Chiến thuyền Chiêm Thành, vua và quân Chiêm, súng thần công, trại quân Trần, cảnh đêm báo tin |
+| `films/tha-giac-tang-thuyen` (commit `eff5928`) | Lê Lợi, nghĩa quân Lam Sơn, quân Minh, thành Đông Quan, thuyền buồm, ngựa, cảnh cắt ngang mặt nước, bản đồ Chi Lăng |
