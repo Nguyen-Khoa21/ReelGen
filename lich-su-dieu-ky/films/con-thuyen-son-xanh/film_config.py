@@ -1,0 +1,5 @@
+SCRIPT_FILE = 'con-thuyen-son-xanh.txt'
+TAKE, TEMPO = 'take1', 1.28
+SHOW = {'một nghìn ba trăm chín mươi': '1390', 'ba mươi năm': '30 năm', 'hơn một trăm chiến thuyền': 'Hơn 100 chiến thuyền', 'hơn một trăm chiếc thuyền': 'Hơn 100 chiếc thuyền'}
+GLUE = ['chế bồng nga', 'trần khát chân', 'ba lậu kê', 'la ngai', 'thượng hoàng', 'chiêm thành', 'thăng long', 'đại việt', 'triều đình', 'chiến thuyền', 'khẩu súng', 'một chiếc', 'loạt đạn', 'cuộc chiến', 'khép lại', 'cuối thời trần', 'vua trần', 'đánh vào', 'trở về', 'trong núi', 'tướng trẻ', 'nhận lệnh', 'lên đường', 'cũng khóc', 'chẳng ai', 'chiếc nào', 'câu trả lời', 'chạy sang', 'viên quan', 'trách phạt', 'mất đầu', 'quân trần', 'ngón tay', 'ra sông', 'sơn xanh', 'cùng nổ', 'ván thuyền', 'gục xuống', 'đạo quân', 'tan vỡ', 'canh ba', 'tin thắng trận', 'tới nơi', 'giật mình', 'tỉnh dậy', 'chiếc lều', 'cây cột', 'cột còn', 'cột gãy', 'lều đứng', 'lều sập', 'thuyền vua', 'ở đâu', 'cũng biết', 'hoả táng', 'dẫn quân', 'về nước', 'sử sách', 'vị tướng', 'phát đạn', 'đầu tiên', 'hôm ấy']
+PORT = 8774

@@ -1,0 +1,5 @@
+SCRIPT_FILE = 'tha-giac-tang-thuyen.txt'
+TAKE, TEMPO = 'take1', 1.25
+SHOW = {'năm trăm chiếc thuyền ấy': '500 chiếc thuyền ấy', 'một nghìn bốn trăm hai mươi bảy': '1427', 'năm trăm chiếc thuyền': '500 chiếc thuyền', 'hai mươi năm': '20 năm', 'mười năm': '10 năm', 'hơn hai trăm năm': 'Hơn 200 năm'}
+GLUE = ['lê lợi', 'vương thông', 'mã kỳ', 'ô mã nhi', 'chi lăng', 'đông quan', 'hà nội', 'lam sơn', 'quân minh', 'nhà minh', 'nhà trần', 'thắng trận', 'kẻ thù', 'trong tay', 'nước ta', 'nghĩa quân', 'ngày nay', 'viện binh', 'hết đường', 'xin hoà', 'hai bên', 'về nước', 'chưa quên', 'tay giặc', 'tướng sĩ', 'mất con', 'con gái', 'lên chín', 'viên quan', 'phương bắc', 'hai người', 'lắc đầu', 'không giết', 'sửa đường', 'phát lương', 'con ngựa', 'mấy nghìn', 'chuyện cũ', 'nửa đêm', 'bị đục', 'đục thuyền', 'lần nữa', 'không nghe', 'hả giận', 'một ngày', 'đạo quân', 'kéo sang', 'mối thù', 'đống lửa', 'ném củi', 'dập tắt', 'chiến tranh', 'đời sau', 'sụp đổ', 'lần nào', 'nhấn chìm', 'không phải', 'cuộc chiến', 'về tới nhà']
+PORT = 8775
