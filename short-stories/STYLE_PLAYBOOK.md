@@ -833,4 +833,11 @@ A standing rule from the creator. The project keeps one code folder per style: `
 | `films/ice-king` | Ships, ice, tropical port; set kit in `src/setkit.js` |
 | `films/pigeon-bomb` | 1940s laboratory, pigeons (`src/pigeon.js`) |
 
-The last three use the split-up engine (`engine.js`, `kit.js`, `sets.js`, `shots.js`), which is also in `../lich-su-dieu-ky/films/dau-ho-quyen/src/`.
+Newer films are in commit `3bfa3ea`, under this folder: `git restore --source 3bfa3ea -- short-stories/films/<slug>`, also from the `ReelGen` root.
+
+| Film | Worth looking at for |
+|---|---|
+| `ghost-army` | 1940s army, tanks, trucks and guns (`src/warkit.js`), crowds, night scene, table map |
+| `hanoi-rats` | Colonial Hanoi, rats with and without tails (`src/rat.js`), sewer tunnel and cutaway (`src/sewer.js`), blackboard inserts |
+
+These two and the last three in the first table use the split-up engine (`engine.js`, `kit.js`, `sets.js`, `shots.js`), which is also in `../lich-su-dieu-ky/films/dau-ho-quyen/src/`.
