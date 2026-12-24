@@ -178,7 +178,8 @@ Thứ tự nhịp 3–7 đổi được theo chuyện. Nhịp 1, 8, 10 thì khô
    `build_vo.py` → `render.py` → `../sfx_mix.py` → `mix_music.py` → `export.sh` → `cover.py`
    Chưa có `render/vo/music/music.mp3` thì bỏ `mix_music.py` và copy `render/vo/mix_sfx.wav` thành `render/vo/mix.wav`.
 6. Đổi giọng thì chạy lại từ `build_vo.py`. Cảnh, phụ đề và SFX tự bám theo giọng mới.
-7. Phim xong thì dọn theo mục 14.
+7. Render nhiều luồng thì cắt đúng đầu cảnh. Mỗi cảnh phải tự gọi `fitShadow(...)`, vì cảnh nào thiếu sẽ ăn bóng của cảnh render trước nó và đổi màu ở chỗ nối luồng. Chạy `flicker.py` để soát.
+8. Phim xong thì dọn theo mục 14.
 
 ## 13. Soát trước khi giao
 
@@ -201,10 +202,12 @@ Luật của chủ kênh. Mỗi dạng phim chỉ giữ một thư mục code, d
 3. Xoá `films/<slug>/`, gồm cả frame, WAV, MP3. Không xoá `films/dau-ho-quyen/`, các file chung `films/*.py` và thư mục của hai kênh kia.
 4. Commit lần xoá đó.
 
-**Lấy lại code phim cũ để xem:** đứng ở thư mục gốc `ReelGen` chạy `git restore --source 94afe0d -- films/<slug>`. Code hiện ra ở `ReelGen/films/`, xem xong thì xoá đi.
+**Lấy lại code phim cũ để xem:** đứng ở thư mục gốc `ReelGen` chạy `git restore --source 94afe0d -- films/<slug>`. Code hiện ra ở `ReelGen/films/`, xem xong thì xoá đi. Phim nào có ghi commit riêng trong bảng thì dùng commit đó với đường dẫn `lich-su-dieu-ky/films/<slug>`.
 
 | Phim | Có gì đáng lấy |
 |---|---|
 | `films/tham-hoa-erfurt-1184` | Đồ và mũ Đức trung cổ, áo giáp, cờ huy hiệu, nhà khung gỗ, râu quai nón |
 | `films/tien-giay-ho-quy-ly` | Áo giao lĩnh, quan phục và mũ thời Trần – Hồ |
 | `films/san-chuot-ha-noi` | Hà Nội thời Pháp, chuột, cống |
+| `films/bay-coc-bach-dang` (commit `a68e83b`) | Thuyền chiến, sông có thuỷ triều, bãi cọc, quán nước, quân Trần và quân Nguyên |
+| `films/gau-binh-nhi-wojtek` (commit `a68e83b`) | Gấu nhiều tư thế, lính Ba Lan thế chiến 2, trại lính, tàu, sở thú, xe tải |
