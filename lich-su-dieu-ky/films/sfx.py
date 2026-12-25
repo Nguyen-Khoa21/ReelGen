@@ -269,3 +269,33 @@ def bicker():                                                                  #
 def roll():                                                                    # light drum roll before a reveal
     q = np.random.default_rng(131); n = 26; h = lambda: nrm(band(noise(.07), 250, 3200, 2) * np.exp(-T(.07) / .012))
     return lay(1.6, *[(1.35 * (i / n) ** .85, h(), (.25 + .75 * i / n) * q.uniform(.85, 1)) for i in range(n + 1)]), 1.35
+
+# ---------- guns, engines, birds (emu war + pigeon films) ----------
+def _shot(q):                                                                  # one round: crack, chest, dry tail
+    d = .16; t = T(d); return nrm(np.tanh(2.2 * band(noise(d), 350, 5200, 2) * np.exp(-t / .014)) + .8 * np.sin(phase(95 + 150 * np.exp(-t / .012))) * np.exp(-t / .035) + .22 * band(noise(d), 300, 1800, 2) * np.exp(-t / .06)) * q.uniform(.8, 1)
+def _burst(n, gap=.105):
+    q = np.random.default_rng(141); return room(lay(n * gap + .3, *[(i * gap + q.uniform(0, .006), _shot(q), 1) for i in range(n)]), .5, .12, 300, 3500)
+def gun3(): return _burst(3), .004
+def gun6(): return _burst(6), .004
+def gun12(): return _burst(12), .004
+def jamclick():                                                                # bolt stops: clack, then two empty clicks
+    c = nrm(clink()[0]); w = nrm(wood()[0]); return lay(.7, (0, w, 1), (.012, c, .45), (.2, nrm(tick()[0]), .8), (.36, nrm(tick()[0]), .7)), .004
+def emudrum():                                                                 # the emu's real voice: hollow double thump from the throat
+    a = lambda f: ((lambda t: np.sin(phase(f * (1 + .25 * np.exp(-t / .02)))) * np.exp(-t / .075) * sm(t / .004) + .5 * np.sin(phase(2.02 * f * np.ones(len(t)))) * np.exp(-t / .045) + .22 * np.sin(phase(3.4 * f * np.ones(len(t)))) * np.exp(-t / .02))(T(.3)))
+    return room(phone(lay(.6, (0, a(104), 1), (.17, a(92), .85)), .8), .35, .15), .006
+def run_e():                                                                   # two-toed feet drumming on dry ground
+    q = np.random.default_rng(143); s = lambda: nrm(band(noise(.09), 160, 1500, 2) * np.exp(-T(.09) / .016) + .5 * np.sin(phase(pts(T(.09), (0, 130), (.09, 70)))) * np.exp(-T(.09) / .013))
+    return lay(1.0, *[(i * .092 + q.uniform(0, .012), s(), q.uniform(.6, 1) * (1 - .05 * i)) for i in range(10)]), .006
+def flaps():                                                                   # wing beats, fast then easing
+    return lay(.75, *[(a, band(noise(.1), 320, 2600, 2) * np.sin(np.pi * T(.1) / .1) ** 2, 1 - .09 * i) for i, a in enumerate([0, .095, .19, .29, .395, .51])]), .05
+def coo():                                                                     # short rolling pigeon coo, breathy
+    t = T(.42); f = pts(t, (0, 330), (.08, 400), (.3, 420), (.42, 350)); e = pts(t, (0, 0), (.04, 1), (.3, .8), (.42, 0)); am = .62 + .38 * np.sin(2 * np.pi * 27 * t)
+    x = (np.sin(phase(f)) + .35 * np.sin(2 * phase(f)) + .14 * np.sin(3 * phase(f))) * e * am + .16 * band(noise(.42), 300, 1400, 2) * e; return room(lay(.62, (0, x, .7), (.2, x[:int(.36 * SR)] * pts(T(.36), (0, 1), (.3, 1), (.36, 0)), 1)), .3, .12), .05
+def static():                                                                  # dead radio: crackle and hiss
+    d = .7; h = band(noise(d), 700, 3800, 2) * (.35 + .65 * (np.abs(wob(d, 38, 21)) > .75)); return nrm(h) * pts(T(d), (0, 0), (.01, 1), (.62, .8), (d, 0)), .01
+def _motor(d, hz, seed, lo, hi):                                               # piston pulses, uneven, plus air: a machine, never a held note
+    t = T(d); p = (np.cumsum(hz * (1 + .03 * wob(d, 5, seed))) / SR) % 1; k = np.exp(-p * 6); j = 1 + .35 * np.clip(wob(d, hz / 2, seed + 1), -1.5, 1.5)
+    x = band((k * j - (k * j).mean()) + .75 * k * noise(d), lo, hi, 2); return x / x.std()
+def bed_truck(d): x = _motor(d, 27, 151, 140, 1700); r = band(noise(d), 200, 1200, 2) * (1 + .5 * np.clip(wob(d, 9, 153), -1, 1.5)); return x + .5 * r / r.std()
+def bed_plane(d): x = _motor(d, 46, 155, 130, 1500); r = band(noise(d), 300, 2600, 2) * (1 + .4 * np.sin(2 * np.pi * 15.3 * T(d))); return x + .55 * r / r.std()
+def bed_static(d): x = band(noise(d), 700, 3600, 2) * (.5 + .5 * (np.abs(wob(d, 30, 157)) > .8)); return x / x.std()
