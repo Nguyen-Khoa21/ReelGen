@@ -833,11 +833,12 @@ A standing rule from the creator. The project keeps one code folder per style: `
 | `films/ice-king` | Ships, ice, tropical port; set kit in `src/setkit.js` |
 | `films/pigeon-bomb` | 1940s laboratory, pigeons (`src/pigeon.js`) |
 
-Newer films are in commit `3bfa3ea`, under this folder: `git restore --source 3bfa3ea -- short-stories/films/<slug>`, also from the `ReelGen` root.
+Newer films are under this folder, each in the commit shown: `git restore --source <commit> -- short-stories/films/<slug>`, also from the `ReelGen` root.
 
-| Film | Worth looking at for |
-|---|---|
-| `ghost-army` | 1940s army, tanks, trucks and guns (`src/warkit.js`), crowds, night scene, table map |
-| `hanoi-rats` | Colonial Hanoi, rats with and without tails (`src/rat.js`), sewer tunnel and cutaway (`src/sewer.js`), blackboard inserts |
+| Film | Commit | Worth looking at for |
+|---|---|---|
+| `ghost-army` | `3bfa3ea` | 1940s army, tanks, trucks and guns (`src/warkit.js`), crowds, night scene, table map |
+| `hanoi-rats` | `3bfa3ea` | Colonial Hanoi, rats with and without tails (`src/rat.js`), sewer tunnel and cutaway (`src/sewer.js`), blackboard inserts |
+| `parachute-beavers` | `a96f4af` | Beavers (`src/beaver.js`), folding box, parachutes, plane inside and out (`src/gear.js`), mules, mountain pond; `reach()` in `src/shots.js` puts a puppet's hand on an object |
 
-These two and the last three in the first table use the split-up engine (`engine.js`, `kit.js`, `sets.js`, `shots.js`), which is also in `../lich-su-dieu-ky/films/dau-ho-quyen/src/`.
+These three and the last three in the first table use the split-up engine (`engine.js`, `kit.js`, `sets.js`, `shots.js`), which is also in `../lich-su-dieu-ky/films/dau-ho-quyen/src/`.
