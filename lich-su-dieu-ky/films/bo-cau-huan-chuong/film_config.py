@@ -1,0 +1,5 @@
+SCRIPT_FILE = 'bo-cau-huan-chuong.txt'
+TAKE, TEMPO = 'take1', 1.16
+SHOW = {'một nghìn chín trăm bốn mươi ba': '1943', 'gi ai giô': 'G.I. Joe', 'hai mươi phút': '20 phút', 'ba mươi cây số': '30 cây số', 'một trăm cây số': '100 cây số'}
+GLUE = ['xảy ra', 'nuôi nó', 'toàn là', 'chỉ có', 'cũng quay về', 'máy bay', 'máy bay mỹ', 'ném bom', 'ngôi làng', 'phe mình', 'điện đài', 'cứu được', 'bồ câu', 'con bồ câu', 'nửa ký', 'nước ý', 'quân đức', 'quân anh', 'mở đường', 'bỏ đi sớm', 'bước vào', 'sực nhớ', 'trận bom', 'im lặng', 'gọi nữa', 'trong góc', 'nghiêng đầu', 'viết vội', 'mấy chữ', 'cuộn lại', 'nhét vào', 'bé xíu', 'thả tay', 'trước mặt', 'đầu kia', 'phi công', 'cánh quạt', 'bắt đầu', 'con chim', 'một mạch', 'một giờ', 'đúng lúc', 'cất cánh', 'đáp xuống', 'người lính', 'ống thư', 'đường băng', 'dừng lại', 'ít nhất', 'một trăm', 'thoát chết', 'dân làng', 'sân bay', 'thật ra', 'đưa thư', 'con đường', 'về chuồng', 'xách lồng', 'mặt trận', 'chỗ cũ', 'ba năm sau', 'luân đôn', 'vị tướng', 'huân chương', 'hai chữ', 'dũng cảm', 'hôm ấy', 'về nhà']
+PORT = 8778
