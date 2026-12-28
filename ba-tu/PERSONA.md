@@ -4,7 +4,7 @@
 
 **Khuôn tiêu đề:** *Bà Tư có thoát được [thảm hoạ] không?*
 
-Tên kênh do chủ kênh đặt: **Bà Tư Ơi !** (24/12/2026). Đã dựng xong: tập 1 `videos/tap-01-cat-lun/`, tập 2 `videos/tap-02-ca-sau/`, tập 3 `videos/tap-03-day-cap/`, tập 4 `videos/tap-04-vu-tru/`.
+Tên kênh do chủ kênh đặt: **Bà Tư Ơi !** (24/12/2026). Đã dựng xong: tập 1 `videos/tap-01-cat-lun/`, tập 2 `videos/tap-02-ca-sau/`, tập 3 `videos/tap-03-day-cap/`, tập 4 `videos/tap-04-vu-tru/`, tập 5 `videos/tap-05-phong-laser/`.
 
 ## 1. Bà là ai
 
@@ -68,7 +68,7 @@ Viết **từ cuối lên đầu**, đừng viết từ câu đầu xuống:
 
 ## 7. 30 tình huống để thử độ bền của ý tưởng
 
-Mới có ý **1 (tập 1)**, ý **2 (tập 3)**, ý **3 (tập 4)** và ý **4 (tập 2)** được kiểm khoa học. 26 ý còn lại là nháp, phải kiểm hai nguồn trước khi viết.
+Mới có ý **1 (tập 1)**, ý **2 (tập 3)**, ý **3 (tập 4)**, ý **4 (tập 2)** và ý **6 (tập 5)** được kiểm khoa học. 25 ý còn lại là nháp, phải kiểm hai nguồn trước khi viết.
 
 | # | Bà Tư có thoát được… | Món trong giỏ | Nguyên lý |
 |---|---|---|---|
@@ -77,7 +77,7 @@ Mới có ý **1 (tập 1)**, ý **2 (tập 3)**, ý **3 (tập 4)** và ý **4 
 | **3** | **Trôi ngoài vũ trụ** | Hũ dưa cải, từng củ khoai | Ném tới trước thì trôi lui sau |
 | **4** | **Cá sấu** | Dây thun cột bún | Hàm cắn rất mạnh nhưng mở rất yếu |
 | 5 | Phòng khoá trái | Tờ báo, cây kim đan | Đẩy chìa rơi lên báo, kéo qua khe cửa |
-| 6 | Bảo tàng đầy tia laze | Phấn rôm | Bụi làm tia sáng hiện ra |
+| **6** | **Phòng đầy tia laser** | Hũ bột năng | Hột bột hắt sáng vô mắt nên tia hiện ra |
 | 7 | Sa mạc | Hai nồi đất, cát ướt | Nước bay hơi làm lạnh |
 | 8 | Đảo hoang | Chai nước lọc | Chai cong gom nắng thành lửa |
 | 9 | Hang bị đá chặn | Đòn gánh | Đòn bẩy |
