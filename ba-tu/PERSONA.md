@@ -4,7 +4,7 @@
 
 **Khuôn tiêu đề:** *Bà Tư có thoát được [thảm hoạ] không?*
 
-Tên kênh do chủ kênh đặt: **Bà Tư Ơi !** (24/12/2026). Đã dựng xong: tập 1 `videos/tap-01-cat-lun/`, tập 2 `videos/tap-02-ca-sau/`, tập 3 `videos/tap-03-day-cap/`, tập 4 `videos/tap-04-vu-tru/`, tập 5 `videos/tap-05-phong-laser/`.
+Tên kênh do chủ kênh đặt: **Bà Tư Ơi !** (24/12/2026). Đã dựng xong: tập 1 `videos/tap-01-cat-lun/`, tập 2 `videos/tap-02-ca-sau/`, tập 3 `videos/tap-03-day-cap/`, tập 4 `videos/tap-04-vu-tru/`, tập 5 `videos/tap-05-phong-laser/`, tập 6 `videos/tap-06-nha-ma/`.
 
 ## 1. Bà là ai
 
@@ -68,7 +68,7 @@ Viết **từ cuối lên đầu**, đừng viết từ câu đầu xuống:
 
 ## 7. 30 tình huống để thử độ bền của ý tưởng
 
-Mới có ý **1 (tập 1)**, ý **2 (tập 3)**, ý **3 (tập 4)**, ý **4 (tập 2)** và ý **6 (tập 5)** được kiểm khoa học. 25 ý còn lại là nháp, phải kiểm hai nguồn trước khi viết.
+Mới có ý **1 (tập 1)**, ý **2 (tập 3)**, ý **3 (tập 4)**, ý **4 (tập 2)**, ý **5 (tập 6)** và ý **6 (tập 5)** được kiểm khoa học. 24 ý còn lại là nháp, phải kiểm hai nguồn trước khi viết.
 
 | # | Bà Tư có thoát được… | Món trong giỏ | Nguyên lý |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Mới có ý **1 (tập 1)**, ý **2 (tập 3)**, ý **3 (tập 4)**, ý **4 (t�
 | **2** | **Dây cáp giữa hai toà nhà** | Sào phơi đồ, hai thúng bí rợ | Gậy dài làm mình ngã chậm lại; đồ nặng treo thấp hơn dây kéo trọng tâm xuống nên tự đứng lại |
 | **3** | **Trôi ngoài vũ trụ** | Hũ dưa cải, từng củ khoai | Ném tới trước thì trôi lui sau |
 | **4** | **Cá sấu** | Dây thun cột bún | Hàm cắn rất mạnh nhưng mở rất yếu |
-| 5 | Phòng khoá trái | Tờ báo, cây kim đan | Đẩy chìa rơi lên báo, kéo qua khe cửa |
+| **5** | **Phòng khoá trái (nhà ma)** | Tờ báo, cây xiên thịt | Đẩy chìa rơi lên báo, kéo từ từ thì ma sát giữ chìa đi theo qua khe cửa |
 | **6** | **Phòng đầy tia laser** | Hũ bột năng | Hột bột hắt sáng vô mắt nên tia hiện ra |
 | 7 | Sa mạc | Hai nồi đất, cát ướt | Nước bay hơi làm lạnh |
 | 8 | Đảo hoang | Chai nước lọc | Chai cong gom nắng thành lửa |
@@ -103,7 +103,7 @@ Mới có ý **1 (tập 1)**, ý **2 (tập 3)**, ý **3 (tập 4)**, ý **4 (t�
 | 29 | Tàu ma | Trứng gà | Trứng lăn cho biết sàn nghiêng hướng nào |
 | 30 | Ma cà rồng | Tỏi | Tập hài: bà chỉ đang làm nước mắm |
 
-Hai ý nên làm tiếp: **5, 26** (chưa kiểm khoa học). Cả hai đều kể được trong một câu. Tránh Titanic, vì OneSmartGuy đã làm.
+Hai ý nên làm tiếp: **26, 20** (chưa kiểm khoa học). Cả hai đều kể được trong một câu. Tránh Titanic, vì OneSmartGuy đã làm.
 
 ## 8. Đã tìm trùng chưa
 
